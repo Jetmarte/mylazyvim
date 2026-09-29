@@ -1,14 +1,16 @@
-function suma(a: number, b: number): number {
-  return a + b;
-}
+console.log("hola");
+console.log("hola2");
 
-console.log(suma(1, 2));
-console.assert(suma(1, 2) === 6);
-
-function resta(a: number, b: number): number {
-  return a - b;
-}
-
-for (let i = 0; i < 10; i++) {
-  console.log(resta(10, i));
+function suma() {
+  let a = 1;
+  let b = 2;
+  let c = a + b;
+  console.log(c);
+  for (let i = 0; i < 10; i++) {
+    console.log(i);
+  }
+  let i = 0;
+  while (i == 0) {
+    console.log("es 0");
+  }
 }

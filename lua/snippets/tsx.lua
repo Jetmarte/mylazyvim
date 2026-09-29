@@ -34,6 +34,20 @@ return {
     t({ "", cb }),
   }),
 
+  -- =======> Componente básico (function) con export default
+  s("rfcx", {
+    t("export default function "),
+    i(1, "Component"),
+    t("() " .. ob),
+    t({ "", "\treturn (" }),
+    t({ "", "\t\t<div>" }),
+    t({ "", "\t\t\t" }),
+    i(2, "// contenido"),
+    t({ "", "\t\t</div>" }),
+    t({ "", "\t)" }),
+    t({ "", cb }),
+  }),
+
   -- =======> Componente de React (function) con export default
   s("rfce", {
     t("import React from 'react'"),
