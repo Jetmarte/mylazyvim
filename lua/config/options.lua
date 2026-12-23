@@ -6,6 +6,9 @@
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"
 
+-- usar sugerencias inline de Copilot (ghost text) en lugar del menú de blink.cmp
+vim.g.ai_cmp = false
+
 -- General options
 vim.g.autoformat = true
 vim.g.lazyvim_picker = "auto"

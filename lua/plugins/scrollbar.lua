@@ -14,22 +14,24 @@ return {
       purple = "#bc8cff",
     }
     require("scrollbar").setup({
-      handle = {
-        color = gh.handle,
-      },
       marks = {
-        Search = { color = gh.orange },
-        Error = { color = gh.error },
-        Warn = { color = gh.warn },
-        Info = { color = gh.info },
-        Hint = { color = gh.hint },
-        Misc = { color = gh.purple },
+        Search = { highlight = { fg = gh.orange } },
+        Error = { highlight = { fg = gh.error } },
+        Warn = { highlight = { fg = gh.warn } },
+        Info = { highlight = { fg = gh.info } },
+        Hint = { highlight = { fg = gh.hint } },
+        Misc = { highlight = { fg = gh.purple } },
+      },
+      providers = {
+        search = true,
+        diagnostic = true,
+        gitsigns = true,
+      },
+      scrollbar = {
+        thumb = {
+          highlight = { bg = gh.handle },
+        },
       },
     })
-
-    -- Opcional: integración con búsqueda y diagnósticos
-    require("scrollbar.handlers.search").setup()
-    require("scrollbar.handlers.gitsigns").setup()
-    require("scrollbar.handlers.diagnostic").setup()
   end,
 }

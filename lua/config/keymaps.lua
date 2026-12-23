@@ -1,5 +1,4 @@
 require("mycode.execute.runCode").setup()
-require("mycode.myconfig.keymaps.necodeium-chat")
 require("mycode.myconfig.keymaps.debugger")
 require("mycode.myconfig.keymaps.window-picker")
 require("mycode.myconfig.keymaps.tmux-move")
@@ -59,9 +58,6 @@ map("n", "K", "<Nop>")
 map("n", "I", "<Nop>")
 map("n", "L", "<Nop>")
 map("n", "<C,Z>", "<Nop>")
-
--- togle neoCodeium
-map("n", "<F9>", ":NeoCodeium toggle<CR>")
 
 -- reload lazyvim and update config
 map("n", "<F4>", ":source $MYVIMRC<CR>")
@@ -138,6 +134,3 @@ WindowPicker()
 
 -- debug code
 Debugger()
-
--- open neocodeium chat
-NeocodeIumChat()
